@@ -5,7 +5,6 @@ const CONFIG = {
     buy: "https://pump.fun",
     chart: "https://dexscreener.com/solana",
     x: "https://x.com",
-    telegram: "https://t.me",
   },
 };
 
