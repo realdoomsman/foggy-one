@@ -1,9 +1,9 @@
 // ---- edit these when the coin is live ----
 const CONFIG = {
-  ca: "", // paste the contract address here; empty shows "coming out of the fog soon"
+  ca: "CmBZie3F7x1ucmmaUnPyFvySNwPa4sk75pAhf4Pw3n4F",
   links: {
-    buy: "https://pump.fun",
-    chart: "https://dexscreener.com/solana",
+    buy: "https://pump.fun/coin/CmBZie3F7x1ucmmaUnPyFvySNwPa4sk75pAhf4Pw3n4F",
+    chart: "https://dexscreener.com/solana/CmBZie3F7x1ucmmaUnPyFvySNwPa4sk75pAhf4Pw3n4F",
     x: "https://x.com/FindFoggy",
   },
 };
