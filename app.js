@@ -9,7 +9,7 @@ const CONFIG = {
 };
 
 const SIGHTINGS = [
-  ["01_stairs", "church stairwell", "4:51pm", "foggy coming downstairs to check if we're up"],
+  ["01_stairs", "stairwell", "4:51pm", "foggy coming downstairs to check if we're up"],
   ["02_pines", "pine forest", "6:02am", "you can't see foggy. foggy can't see you."],
   ["03_hospital", "hospital, room 2", "11:40am", "doctor: it's just a little fog. me:"],
   ["04_bathroom", "basement bathroom", "3:00am", "foggy is in the bathroom. he will not explain."],
