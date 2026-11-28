@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>foggy ($FOGGY)</title>
+<meta name="description" content="foggy is a frog. you can't really see him. nobody knows where it's going. not even foggy.">
+<meta property="og:title" content="foggy ($FOGGY)">
+<meta property="og:description" content="nobody knows where it's going. not even foggy.">
+<meta property="og:image" content="https://foggy.one/img/og-1200x630.jpg">
+<meta property="og:url" content="https://foggy.one/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="foggy ($FOGGY)">
+<meta name="twitter:description" content="nobody knows where it's going. not even foggy.">
+<meta name="twitter:image" content="https://foggy.one/img/og-1200x630.jpg">
+<link rel="canonical" href="https://foggy.one/">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#"><img src="img/pfp-400.png" alt=""> foggy</a>
+  <nav>
+    <a href="#what">what</a>
+    <a href="#sightings">sightings</a>
+    <a href="#maker">meme maker</a>
+    <a href="#how">how</a>
+  </nav>
+  <a class="btn small" data-link="buy" href="#" target="_blank" rel="noopener">buy $FOGGY</a>
+</header>
+
+<section class="hero" id="hero">
+  <div class="hero-inner">
+    <img class="hero-fog" src="img/fog-standing.png" alt="foggy, a green frog, standing there">
+    <h1>foggy</h1>
+    <p class="tag">nobody knows where it's going. not even foggy.</p>
+    <div class="ca" id="ca">
+      <span class="ca-label">CA</span>
+      <code id="ca-text">coming out of the fog soon</code>
+      <button id="ca-copy" type="button">copy</button>
+    </div>
+    <div class="links">
+      <a class="btn" data-link="buy" href="#" target="_blank" rel="noopener">buy</a>
+      <a class="btn ghost" data-link="chart" href="#" target="_blank" rel="noopener">chart</a>
+      <a class="btn ghost" data-link="x" href="#" target="_blank" rel="noopener">x</a>
+      <a class="btn ghost" data-link="telegram" href="#" target="_blank" rel="noopener">telegram</a>
+    </div>
+  </div>
+  <canvas id="fogcanvas" aria-hidden="true"></canvas>
+  <p class="hint">move your mouse to clear the fog. it comes back. it always comes back.</p>
+</section>
+
+<section class="what" id="what">
+  <div class="cols">
+    <div>
+      <h2>what is foggy?</h2>
+      <p>foggy is a frog.</p>
+      <p>you can't really see him. nobody can. he shows up in blurry photos in places he shouldn't be. stairs. hospitals. the bathroom at 3am. a parking garage on level 3. he just stands there.</p>
+      <p>everyone wants a clear view. perfect art, perfect roadmap, perfect launch, perfect chart. foggy doesn't have any of that. the roadmap is foggy. the chart is foggy. foggy is foggy.</p>
+      <p>memecoins were never supposed to be clear. they were supposed to be a feeling. foggy is that feeling: you don't know where it's going, you just know you're in it.</p>
+      <p class="big">you can't see foggy.<br>foggy can't see you.<br>that's the whole thing.</p>
+    </div>
+    <figure class="clip">
+      <video src="img/fog-walk.mp4" autoplay muted loop playsinline poster="img/sightings/22_door.jpg"></video>
+      <figcaption>footage of foggy approaching. source unknown.</figcaption>
+    </figure>
+  </div>
+  <ul class="facts">
+    <li><b>name</b> foggy</li>
+    <li><b>ticker</b> $FOGGY</li>
+    <li><b>roadmap</b> can't see one</li>
+    <li><b>team</b> foggy</li>
+    <li><b>utility</b> standing there</li>
+    <li><b>tax</b> 0 / 0</li>
+  </ul>
+</section>
+
+<section class="sightings" id="sightings">
+  <h2>confirmed sightings</h2>
+  <p class="sub">every photo of foggy is blurry. that's how you know it's real. tap one to save it.</p>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="maker" id="maker">
+  <h2>meme maker</h2>
+  <p class="sub">pick a sighting, write something, post it. foggy doesn't check.</p>
+  <div class="maker-ui">
+    <canvas id="mk-canvas" width="1080" height="1300"></canvas>
+    <div class="mk-controls">
+      <label>caption
+        <textarea id="mk-text" rows="3" maxlength="160">foggy when someone asks for the roadmap</textarea>
+      </label>
+      <label>style
+        <select id="mk-style">
+          <option value="top">white bar on top</option>
+          <option value="impact">IMPACT top / bottom (use | to split)</option>
+          <option value="none">no caption, just foggy</option>
+        </select>
+      </label>
+      <div class="mk-thumbs" id="mk-thumbs"></div>
+      <div class="mk-row">
+        <button class="btn" id="mk-random" type="button">random</button>
+        <button class="btn" id="mk-dl" type="button">download</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <h2>how to get lost in the fog</h2>
+  <ol>
+    <li><b>get a wallet.</b> phantom or solflare. write the words down somewhere that isn't foggy.</li>
+    <li><b>get some SOL.</b> buy it on an exchange and send it to your wallet.</li>
+    <li><b>buy $FOGGY.</b> paste the CA on the buy page. double check it. foggy won't.</li>
+    <li><b>stand there.</b> you don't know where it's going. that's the point.</li>
+  </ol>
+</section>
+
+<section class="memes" id="memes">
+  <h2>memes</h2>
+  <p class="sub">steal all of them.</p>
+  <div class="grid memes-grid" id="memes-grid"></div>
+</section>
+
+<footer>
+  <img src="img/pfp-400.png" alt="">
+  <p>$FOGGY is a meme coin with no intrinsic value or expectation of financial return. there is no team, no roadmap, and no promises. it's too foggy for any of that.</p>
+  <p class="muted">foggy © nobody. foggy was here.</p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <img id="lb-img" alt="">
+  <p id="lb-cap"></p>
+  <div class="mk-row">
+    <a class="btn" id="lb-dl" download>save</a>
+    <button class="btn ghost" id="lb-close" type="button">close</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
