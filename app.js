@@ -4,7 +4,7 @@ const CONFIG = {
   links: {
     buy: "https://pump.fun",
     chart: "https://dexscreener.com/solana",
-    x: "https://x.com",
+    x: "https://x.com/FindFoggy",
   },
 };
 
